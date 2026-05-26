@@ -1,0 +1,23 @@
+class Solution(object):
+    def numberOfSpecialChars(self, word):
+        
+        
+        small = set()
+        capital = set()
+        
+        for ch in word:
+            if ch.islower():
+                small.add(ch)
+            else:
+                capital.add(ch.lower())
+        
+        count = 0
+        
+        for ch in small:
+            if ch in capital:
+                count += 1
+        
+        return count
+        
+
+        
